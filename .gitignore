@@ -1,0 +1,6 @@
+*.exe
+*.log
+*.ini
+*.s3db
+selftest.txt
+traytest.txt
