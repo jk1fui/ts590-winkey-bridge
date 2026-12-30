@@ -40,7 +40,7 @@ N1MM+ ─ COM4  ⇔ COM5  ─┘
 
 1. **仮想COMポート**: com0comで`COM10 ⇔ COM11`と`COM4 ⇔ COM5`の2組を作ります。
 2. **リグ**: USBの通信速度を115200bpsにします。CWを実際に送信するときは、ブレークインをONにします。
-3. **ビルド**: `build.bat`を実行すると`KyBridge.exe`ができます。開発環境のインストールは要りません。
+3. **ソフト**: [Releases](https://github.com/jk1fui/ts590-winkey-bridge/releases)からzipをダウンロードし、好きなフォルダに展開します。自分でビルドする場合は`build.bat`を実行してください（開発環境のインストールは要りません）。
 4. **ポート番号**: `start-bridge.bat`の`--rig`をTS-590の実際のCOM番号に合わせます。
 5. **N1MM+**: 「Config」→「Configure Ports, Mode Control, Winkey, etc...」で次のように設定します。
 
@@ -130,7 +130,7 @@ Port numbers are examples.
 
 1. Install the signed version of [com0com](https://sourceforge.net/projects/com0com/) and create two pairs: `COM10 <-> COM11` and `COM4 <-> COM5`.
 2. Set the radio's USB speed to 115200 bps, and turn break-in ON when you want to transmit.
-3. Run `build.bat` to create `KyBridge.exe`. It uses the compiler included with .NET Framework 4.x.
+3. Download the zip from [Releases](https://github.com/jk1fui/ts590-winkey-bridge/releases) and extract it, or run `build.bat` to build `KyBridge.exe` with the compiler included in .NET Framework 4.x.
 4. Set `--rig` in `start-bridge.bat` to your TS-590's real COM port.
 5. In the N1MM+ Configurer:
    - COM10: radio TS-590, 115200, 8N1, "PTT via Radio Command CW Mode" **unchecked**
