@@ -16,9 +16,6 @@ N1MM+ ─ COM4  ⇔ COM5  ─┘
         (WinKeyer)
 ```
 
-> [!WARNING]
-> リグのブレークインがONのとき、N1MM+からCWを送ると**実際に電波が出ます**。最初はダミーロードをつないで試してください。
-
 ## 動作確認の範囲
 
 | 項目 | 状況 |
@@ -74,7 +71,7 @@ N1MM+には、リグの本物のCOMポート（例ではCOM6）を**指定しな
 | `--baud 115200` | 115200 | リグとの通信速度 |
 | `--lead 150` | 150 | 次の文字を何ms前に渡すか。小さいほど遅くまで訂正できますが、途切れやすくなります |
 | `--hold 1200` | 1200 | コールを消した所まで来たとき、打ち直しを最大何ms待つか |
-| `--no-tx` | | リグコンからの`TX`と`VX`設定コマンドを遮断。ブレークインがONなら`KY`による送信は**止まりません** |
+| `--no-tx` | | リグコンからの`TX`と`VX`設定コマンドを遮断。`KY`によるCW送信は止めません |
 | `--trace` | | 詳しいやり取りを記録の画面にも出す |
 
 ## 制限
@@ -119,9 +116,6 @@ Use **CAT control and CW keying at the same time** over the TS-590's single USB 
 - **Callsign edits made while sending are applied to characters not yet sent**
 - Runs in the notification area (the user interface is in Japanese)
 
-> [!WARNING]
-> With break-in ON, sending CW from N1MM+ **really transmits**. Test into a dummy load first.
-
 **Tested with:** TS-590S (firmware 2.03), N1MM Logger+, Windows 11. The 40 wpm on-air timing was checked into a dummy load with an earlier version that sent text in blocks. The TS-590SG, other Kenwood radios and other loggers are untested.
 
 ### Setup
@@ -146,7 +140,7 @@ Port numbers are examples.
 | `--baud` | 115200 | Radio port speed |
 | `--lead` | 150 | How many ms early the next character is handed to the radio |
 | `--hold` | 1200 | How many ms to wait for retyping when sending reaches an erased character |
-| `--no-tx` | | Blocks `TX` and `VX`-setting commands from CAT. It does **not** stop `KY` keying when break-in is ON |
+| `--no-tx` | | Blocks `TX` and `VX`-setting commands from CAT. It does not stop `KY` keying |
 | `--trace` | | Shows detailed traffic in the log window |
 
 ### How it works
